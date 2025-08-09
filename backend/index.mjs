@@ -8,7 +8,7 @@ app.use(express.json())
 dotenv.config()
 app.use(cors())
 
-const port = process.env.PORT 
+const port = process.env.PORT || 3000
 main().catch(err => console.log(err));
 async function main() {
     await mongoose.connect(process.env.MONGO_URI)
